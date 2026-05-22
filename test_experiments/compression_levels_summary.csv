@@ -1,0 +1,4 @@
+compression_ratio,bleu4,rouge1,rouge2,rougeL,semantic_similarity,information_loss,level
+0.6895,0.1749,0.7269,0.4572,0.7269,0.8599,0.1401,mild
+0.624,0.1321,0.6645,0.3713,0.6645,0.8011,0.1989,medium
+0.1688,0.0037,0.2097,0.0,0.1937,0.2487,0.7512,aggressive
